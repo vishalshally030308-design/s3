@@ -1,0 +1,11 @@
+# ─────────────────────────────────────────────
+# Copy this file to terraform.tfvars and fill in
+# your own values before running terraform apply.
+# ─────────────────────────────────────────────
+
+aws_region          = "us-east-1"
+bucket_name         = "my-static-website-unique-name-123"   # must be globally unique
+environment         = "prod"
+website_source_path = "./website"   # path to your local site folder
+index_document      = "index.html"
+error_document      = "error.html"
